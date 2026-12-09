@@ -3,7 +3,7 @@
     "description": "Collapsible customer groups in Kimai's project lists, select lists as tall as the window, no keyboard on touch, default project and activity and required customer in the timesheet forms",
     "homepage": "https://github.com/6801318d8d/CustomerGroupsBundle",
     "type": "kimai-plugin",
-    "version": "1.5.0",
+    "version": "1.5.1",
     "license": "MIT",
     "authors": [
         {

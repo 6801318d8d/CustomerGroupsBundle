@@ -9,3 +9,6 @@ services:
 
     KimaiPlugin\CustomerGroupsBundle\Form\:
         resource: '../../Form/'
+
+    # the bundle itself, tagged by Kimai's PluginInterface: without it Kimai does not list the plugin
+    KimaiPlugin\CustomerGroupsBundle\CustomerGroupsBundle: ~

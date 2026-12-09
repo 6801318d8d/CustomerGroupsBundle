@@ -113,6 +113,8 @@ the lists fall back to Kimai's own behaviour; please open an issue.
 
 ## Changes
 
+- 1.5.1: listed among the installed plugins (System > Plugins, `bin/console kimai:plugins`, `/api/plugins`):
+  Kimai loaded it but did not list it.
 - 1.5.0: in the timesheet forms, choosing a project selects the activity of your latest entry for that project; the
   activity list stays disabled until a project is chosen; the customer is required.
 - 1.4.0: in the timesheet forms, choosing a project fills in its customer.
